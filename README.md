@@ -136,6 +136,13 @@ The Express backend provides endpoints for:
 - Transaction categories are checked against the selected transaction type.
 - Backend errors are handled through centralized error-handling middleware.
 - MongoDB stores application data persistently.
+## Screenshots
+
+### Dashboard
+![NiveshPilot Lite Dashboard](screenshots/dashboard.png)
+
+### Transactions
+![NiveshPilot Lite Transactions](screenshots/transactions.png)
 
 ## Testing
 
